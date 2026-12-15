@@ -1,0 +1,7 @@
+.button {
+  --btn-color: #1f6feb;
+  background: var(--btn-color);
+}
+
+.button--danger  { --btn-color: #cf222e; }
+.button--success { --btn-color: #1a7f37; }

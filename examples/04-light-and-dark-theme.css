@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --text: #24292f;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --text: #e6edf3;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}

@@ -1,0 +1,4 @@
+.card {
+  /* if --card-bg is not set, white is used */
+  background: var(--card-bg, #fff);
+}

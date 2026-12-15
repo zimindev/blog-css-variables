@@ -1,0 +1,7 @@
+:root { --tablet: 768px; }
+
+/* this does NOT work */
+@media (min-width: var(--tablet)) { }
+
+/* write the value itself */
+@media (min-width: 768px) { }
