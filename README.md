@@ -6,6 +6,8 @@
 
 📖 Read on the blog: [blog.zimin.dev/css-variables-custom-properties-and-dark-theme](https://blog.zimin.dev/css-variables-custom-properties-and-dark-theme/)
 
+▶️ Live demo: [zimindev.github.io/blog-css-variables](https://zimindev.github.io/blog-css-variables/)
+
 Hi, friends! Imagine the client asks you to change the main colour, and it appears in the code 80 times. With CSS variables you change one line.
 
 ## Declare and use

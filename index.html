@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Variables: Custom Properties and a Dark Theme | Demo</title>
+  <link rel="canonical" href="https://blog.zimin.dev/css-variables-custom-properties-and-dark-theme/">
+  <style>
+    /* demo page background and font */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 1rem/1.5 system-ui, sans-serif; color: #e6edf3; background: #0d1117; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button type="button" id="theme-toggle">Change theme</button>
+  <p>One click changes two variables, and the whole page follows.</p>
+  <p>
+    <button class="button">Normal</button>
+    <button class="button button--danger">Danger</button>
+    <button class="button button--success">Success</button>
+  </p>
+  <script src="script.js"></script>
+</body>
+</html>
